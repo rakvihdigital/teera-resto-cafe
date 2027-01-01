@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#7a351c" stroke-width="1.35">
+<g id="pod" transform="translate(30 30) rotate(-34)">
+<path d="M0-28C-27-19-20 12 0 28C20 12 27-19 0-28ZM0-28Q-16-15 0 28Q16-15 0-28V28M0-28v-5"/></g>
+<use href="#pod" transform="translate(60 60)"/>
+<use href="#pod" transform="translate(120 0) rotate(90)"/>
+<use href="#pod" transform="translate(60 60) rotate(90)"/>
+</svg>

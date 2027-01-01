@@ -1,0 +1,10 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../pages";
+@source "../components";
+@theme {
+  --color-teera: #234746;
+  --color-butter: #f3ce49;
+  --color-parchment: #fff8e9;
+  --font-display: Anton, sans-serif;
+}

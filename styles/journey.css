@@ -1,0 +1,497 @@
+video {
+  pointer-events: none;
+}
+video::-webkit-media-controls,
+video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+}
+.journey.pinned {
+  height: 200svh;
+}
+.journey.celebrations.pinned {
+  height: 250svh;
+}
+.journey.pinned > :first-child {
+  position: sticky;
+  top: 0;
+}
+.journey .gallery,
+.pickStage,
+body.events .celebrations .events {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 96px 0 32px;
+  overflow: clip;
+}
+body.events .celebrations .events {
+  background: radial-gradient(
+    ellipse at 50% 60%,
+    #805028,
+    #143936 64%,
+    #082522
+  );
+}
+.celebrations .reel3d {
+  width: 100%;
+  padding: 0 0 12px;
+}
+.celebrations .fan {
+  height: min(56svh, 570px);
+}
+.celebrations .fan button {
+  border: 1px solid #f4d69291;
+}
+.celebrations .fan button[inert] {
+  opacity: 0;
+  pointer-events: none;
+}
+.celebrations .fan img {
+  object-fit: cover;
+}
+.celebrations .reelControls {
+  margin-top: 8px;
+  color: #fff2cc;
+}
+.celebrations .events h2,
+.memories .gallery h2 {
+  font: 400 min(7vw, 9svh)/1.1 Anton;
+  margin: 14px 0;
+  text-transform: uppercase;
+}
+.celebrations .events > small {
+  color: #ffda92;
+}
+.pickStage {
+  padding-bottom: 65px;
+  background: radial-gradient(ellipse, #f4bb73, transparent 70%), #fff2d9;
+}
+.pickStage .specials {
+  margin: 0 auto;
+  width: min(84%, 1180px, 152svh);
+}
+.memories .gallery {
+  background: radial-gradient(ellipse at center, #347769, #113e39 65%, #092f2b);
+  color: #fff4d7;
+}
+.memories .gallery > small,
+.memories .gallery em {
+  color: #ffd481;
+}
+.memories .gallery h2 {
+  color: inherit;
+}
+.memories .gallery em {
+  font: italic 1.17em/1 Georgia;
+  text-transform: none;
+}
+.memories .mosaic {
+  width: min(85vw, 102svh, 1080px);
+  height: min(42svh, 45vw);
+  margin: 2.5svh auto 4svh;
+  position: relative;
+  perspective: 1400px;
+  display: block;
+}
+.memories .mosaic button {
+  position: absolute;
+  left: 2%;
+  top: 0;
+  width: 57%;
+  height: 100%;
+  border-radius: 6px;
+  background: #fff6e4;
+  padding: clamp(5px, 1vw, 13px);
+  box-shadow: 0 18px 45px #001b1975;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #193c36;
+  transform: translate3d(
+      calc(var(--offset) * 96%),
+      0,
+      calc(var(--offset) * -210px)
+    )
+    rotateY(calc(var(--offset) * 35deg)) rotate(-6deg);
+  transition:
+    transform 0.85s cubic-bezier(0.2, 0.72, 0.22, 1),
+    opacity 0.6s;
+}
+.memories .mosaic button:nth-child(even) {
+  left: auto;
+  right: 3%;
+  width: 45%;
+  top: 5%;
+  transform: translate3d(
+      calc(var(--offset) * 110%),
+      0,
+      calc(var(--offset) * 150px)
+    )
+    rotateY(calc(var(--offset) * -32deg)) rotate(7deg);
+}
+.memories .mosaic button[inert] {
+  opacity: 0;
+  pointer-events: none;
+}
+.memories .mosaic img {
+  height: 0;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+}
+.memories .mosaic span {
+  font: italic clamp(16px, 2.7svh, 27px) Georgia;
+  text-transform: none;
+}
+.snapTabs {
+  display: flex;
+  margin: 1svh 0 2svh;
+  gap: 6px;
+}
+.snapTabs button {
+  background: transparent;
+  color: inherit;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  padding: 12px;
+}
+.snapTabs button[aria-pressed="true"] {
+  border-color: #ffc868;
+  color: #ffc868;
+}
+@media (max-width: 700px) {
+  .pickStage .specials {
+    width: min(85%, 410px, calc(60svh - 100px));
+  }
+  .celebrations .events h2,
+  .memories .gallery h2 {
+    font-size: min(10vw, 6svh);
+    max-width: 90%;
+  }
+  .memories .gallery em {
+    display: block;
+  }
+  .memories .mosaic {
+    width: 89%;
+    height: min(40svh, 90vw);
+  }
+  .memories .mosaic button {
+    height: 74%;
+    width: 69%;
+    align-items: flex-start;
+    padding-left: 9px;
+  }
+  .memories .mosaic button:nth-child(even) {
+    width: 56%;
+    height: 68%;
+    top: 32%;
+  }
+  .snapTabs button {
+    font-size: 10px;
+    padding: 12px 6px;
+  }
+  .celebrations .events > small {
+    font-size: 9px;
+  }
+  .celebrations .fan {
+    height: 50svh;
+  }
+}
+@media (max-height: 550px) {
+  .journey.pinned,
+  .journey.celebrations.pinned {
+    height: auto;
+  }
+  .journey.pinned > :first-child {
+    position: relative;
+  }
+  .celebrations .fan,
+  .memories .mosaic {
+    height: 330px;
+  }
+  .pickStage .specials {
+    width: min(80%, 430px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.feature.events > small {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  font: 600 clamp(10px, 0.83vw, 14px)/1.4 Archivo;
+  letter-spacing: 0.16em;
+  color: #ffda92;
+}
+.feature.events > small i {
+  font: 18px Georgia;
+}
+.feature.events h2,
+.celebrations .events h2,
+.kitchenFilm h2 {
+  font: 400 clamp(42px, min(5.2vw, 8svh), 90px)/1.04 Anton;
+  letter-spacing: 0;
+  margin: 12px 0 24px;
+  color: #fff5df;
+}
+.feature.events h2 em,
+.kitchenFilm em {
+  font: italic 1.13em/1 Georgia;
+  text-transform: none;
+  color: #ffd183;
+  letter-spacing: -0.045em;
+}
+.celebrations .events h2 {
+  margin-bottom: 8px;
+}
+.feature.seats h2,
+.feature.stories h2 {
+  margin: 10px 0 22px;
+}
+.diningTabs {
+  display: none;
+}
+.kitchenFilm {
+  background: radial-gradient(ellipse at right, #24564c, #102e2a 80%);
+  color: #fff3d8;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  padding: 3.5vw 6%;
+  gap: 5vw;
+}
+.kitchenFilm video {
+  width: 100%;
+  height: clamp(360px, 32vw, 540px);
+  object-fit: cover;
+  border-radius: 22px 100px 22px 22px;
+}
+.kitchenFilm small {
+  color: #ffd183;
+}
+.kitchenFilm em {
+  display: block;
+}
+.kitchenFilm p {
+  max-width: 42ch;
+  font-size: clamp(16px, 1.25vw, 22px);
+  margin: 16px 0 22px;
+}
+@media (max-width: 759px) {
+  .feature.events > small {
+    font-size: clamp(8px, 2.45vw, 11px);
+    gap: 7px;
+    letter-spacing: 0.09em;
+  }
+  .feature.events h2,
+  .celebrations .events h2 {
+    font-size: min(11vw, 6svh);
+    margin: 10px auto 16px;
+  }
+  .feature.events h2 em {
+    display: block;
+  }
+  .kitchenFilm {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 28px 6%;
+  }
+  .kitchenFilm video {
+    height: clamp(190px, 57vw, 300px);
+    border-radius: 16px 60px 16px 16px;
+  }
+  .kitchenFilm h2 {
+    margin-bottom: 12px;
+  }
+  .kitchenFilm p {
+    margin: 10px 0 18px;
+  }
+  .diningTrack.pinned {
+    height: 255svh;
+  }
+  .diningTrack.pinned .seats {
+    position: sticky;
+    top: clamp(64px, 11svh, 108px);
+    padding-block: 18px 8px;
+  }
+  .diningTrack .strips {
+    position: relative;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 0;
+  }
+  .diningTrack .seats .strips a:nth-child(n) {
+    flex: 0 0 100%;
+    min-width: 100%;
+    height: min(63svh, 137vw);
+    scroll-snap-align: center;
+    transform: none;
+    opacity: 1;
+  }
+  .diningTrack .strips a span {
+    opacity: 1;
+    font: italic 30px Georgia;
+    letter-spacing: 0;
+    transition: translate 0.55s;
+    translate: 0 20px;
+  }
+  .diningTrack .strips a.featuredSeat span {
+    translate: 0;
+  }
+  .diningTabs {
+    display: flex;
+    justify-content: center;
+  }
+  .diningTabs button {
+    padding: 18px 5px;
+    background: none;
+  }
+  .diningTabs button:before {
+    content: "";
+    display: block;
+    height: 5px;
+    width: 12px;
+    border-radius: 6px;
+    background: #c3ac86;
+    transition: width 0.35s;
+  }
+  .diningTabs button[aria-pressed="true"]:before {
+    width: 38px;
+    background: var(--teal);
+  }
+}
+@media (max-height: 500px) {
+  .diningTrack.pinned {
+    height: auto;
+  }
+  .diningTrack.pinned .seats {
+    position: relative;
+    top: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .diningTrack * {
+    transition: none !important;
+  }
+}
+
+/* Share the first coffee scene's light across the lake-facing sections. */
+#heroStage,
+.feature.events,
+body.events .celebrations .events,
+.memories .gallery,
+.kitchenFilm {
+  background: var(--filter-sky);
+  color: var(--slate);
+}
+#heroStage .canopy {
+  opacity: 0.16;
+}
+#heroStage :is(.brand, #desc, #count, .hint, .explore),
+.feature.events h2,
+.celebrations .reelControls,
+.kitchenFilm h2 {
+  color: var(--slate);
+}
+#heroStage .brand strong,
+#heroStage em,
+.feature.events h2 em,
+.feature.events > small,
+body.events .celebrations .events > small,
+.memories .gallery > small,
+.memories .gallery em,
+.kitchenFilm small,
+.kitchenFilm em,
+.memories .snapTabs button[aria-pressed="true"] {
+  color: var(--bronze);
+}
+#heroStage .brand:before,
+.memories .snapTabs button[aria-pressed="true"] {
+  border-color: var(--bronze);
+}
+#heroStage .brand:before,
+#marks .on {
+  background-color: var(--bronze);
+}
+#marks button:not(.on) {
+  background-color: #192f4350;
+}
+#controls > button {
+  border-color: #192f4377;
+  color: var(--slate);
+  background: #fffbefaa;
+}
+#heroStage #view {
+  background: #101c29;
+  color: #fff8e9;
+}
+#status:first-letter {
+  color: inherit;
+}
+#picks.pinned {
+  height: calc(90svh + min(36vw, 505px) + 62px);
+}
+#picks .pickStage {
+  min-height: 0;
+  padding: 14px 0 40px;
+}
+#picks.pinned .pickStage {
+  top: max(76px, calc(50svh - min(18vw, 252px) - 10px));
+}
+@media (max-width: 700px) {
+  #picks.pinned {
+    height: calc(90svh + min(134vw, 645px, 95svh - 157px) + 60px);
+  }
+  #picks.pinned .pickStage {
+    top: 70px;
+  }
+}
+@media (max-height: 550px) {
+  #picks.pinned {
+    height: auto;
+  }
+  #picks.pinned .pickStage {
+    top: 0;
+  }
+}
+
+#picks {
+  background: #fff2d9;
+}
+
+.menu #menu .menu-title h2 {
+  color: var(--slate);
+}
+.menu .menu-title h2 em,
+.our-cafe .cinema h2 em {
+  font:
+    italic 1.1em/1.06 Georgia,
+    serif;
+  text-transform: none;
+  letter-spacing: -0.045em;
+  color: var(--bronze);
+}
+.our-cafe .cinema h2 em {
+  color: #ffd183;
+  text-shadow: 0 2px 12px #0008;
+}
+@media (max-width: 600px) {
+  .our-cafe .cinema h2 {
+    font-size: min(10.4vw, 48px);
+  }
+  .menu #menu .menu-title h2 {
+    font-size: min(9.6vw, 48px);
+  }
+}

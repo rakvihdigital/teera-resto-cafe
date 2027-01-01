@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration
+.env*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Local development notes, references and archives
+AGENTS.md
+CLAUDE.md
+.codex/
+.claude/
+.before-next/
+screenshots/
+HOW-WE-MADE.md
+PROMPTS.md
+PSEUDOCODE.md
+SITE.md
+*.zip

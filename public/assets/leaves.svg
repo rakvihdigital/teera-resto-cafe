@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" stroke="#436a35" stroke-width="1.4">
+<g id="sprig"><path d="M17 76Q59 61 55 11Q9 24 17 76ZM9 87 49 23M29 55 26 39M31 52 46 45M21 67 35 61M38 39 36 29"/>
+<path d="M31 80Q41 53 74 61Q66 84 31 80ZM25 83 65 65M44 74 48 65"/></g>
+<use href="#sprig" transform="translate(80 80)"/>
+<use href="#sprig" transform="translate(160 80) rotate(180)"/>
+<use href="#sprig" transform="translate(80 160) rotate(180)"/>
+</svg>

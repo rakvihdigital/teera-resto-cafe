@@ -1,0 +1,43 @@
+.controls {
+  position: fixed;
+  z-index: 48;
+  right: clamp(10px, 1.5vw, 26px);
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  display: grid;
+  padding: 3px;
+  background: #101c29ed;
+  backdrop-filter: blur(10px);
+  border: 1px solid #eac67c99;
+  border-radius: 22px;
+  box-shadow: 0 4px 16px #15233430;
+}
+.controls button {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  height: 42px;
+  width: 104px;
+  padding: 0 10px;
+  background: none;
+  color: #fff5dc;
+  font: 600 12px Archivo;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.controls button:hover {
+  transform: none;
+  background: #ffffff16;
+}
+.controls button[aria-pressed="true"] {
+  background: #ffda80;
+  color: #101c29;
+}
+@media (max-width: 759px) {
+  .controls button {
+    width: 91px;
+    font-size: 11px;
+    padding: 0 6px;
+    gap: 3px;
+  }
+}
