@@ -112,7 +112,9 @@ export function Footer({ route }) {
       </div>
       <aside>
         © 2026 Teera Resto Cafe
-        <a href="https://rakvih.in">Developed by Rakvih</a>
+        <a className="developerCredit" href="https://rakvih.in">
+          Developed by:- <span>rakvih</span>
+        </a>
       </aside>
     </footer>
   );

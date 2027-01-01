@@ -2329,3 +2329,17 @@ button[aria-label$="café view"] {
     font-size: 9px;
   }
 }
+
+footer a.developerCredit {
+  color: #fff;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: clamp(13px, 1vw, 16px);
+}
+.developerCredit span {
+  color: #ffdf36;
+  transition: text-shadow 250ms ease;
+}
+.developerCredit:is(:hover, :focus-visible) span {
+  text-shadow: 0 0 6px #ffdf36aa, 0 0 16px #ffc400aa;
+}
